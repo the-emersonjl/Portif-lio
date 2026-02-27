@@ -1,0 +1,21 @@
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+
+# Streamlit
+.streamlit/
+
+# Configurações do Agente (Antigravity)
+.agent/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Pastas de documentos locais não utilizadas
+Documentos/
